@@ -1,4 +1,4 @@
-// Last updated: 12/18/2026, 3:55:54 PM
+// Last updated: 12/18/2026, 3:56:20 PM
 1class Solution {
 2    public int findMaxConsecutiveOnes(int[] nums) {
 3        int res = 0;
