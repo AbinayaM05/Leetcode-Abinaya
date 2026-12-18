@@ -1,4 +1,4 @@
-// Last updated: 12/18/2026, 3:58:00 PM
+// Last updated: 12/18/2026, 3:58:21 PM
 1class Solution {
 2    public int minStartValue(int[] nums) {
 3        int mn = nums[0], n = nums.length;
