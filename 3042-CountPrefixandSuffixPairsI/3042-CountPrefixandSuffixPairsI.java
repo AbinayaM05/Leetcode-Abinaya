@@ -1,4 +1,4 @@
-// Last updated: 12/18/2026, 3:11:57 PM
+// Last updated: 12/18/2026, 3:12:01 PM
 1class Solution {
 2    private boolean isPrefixAndSuffix(String str1, String str2) {
 3        int n1 = str1.length(), n2 = str2.length();
