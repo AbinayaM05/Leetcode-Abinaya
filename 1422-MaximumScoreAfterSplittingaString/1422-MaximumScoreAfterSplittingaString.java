@@ -1,4 +1,4 @@
-// Last updated: 12/21/2026, 8:58:33 AM
+// Last updated: 12/21/2026, 8:58:42 AM
 1public class Solution {
 2    public int maxScore(String inputStr) {
 3        int totalOnes = 0;
